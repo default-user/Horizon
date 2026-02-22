@@ -1,0 +1,38 @@
+# horizon.toml — minimal runnable configuration
+#
+# This file configures the Horizon Runtime for a standard workspace layout.
+# Copy to your working directory (or set HORIZON_CONFIG_PATH) and run:
+#
+#   horizon doctor      # validate environment
+#   horizon crystalize  # build hypercrystal outputs
+#   horizon query "foo" # query the bank
+#   horizon run "foo"   # full meso pipeline
+
+[paths]
+# Root of the Origin knowledge bank (git-subtree absorbed).
+origin_root = "kernel/origin"
+
+# Root where hypercrystal outputs are written (gitignored).
+hypercrystal_root = "kernel/hypercrystal"
+
+[crystal]
+# SQLite index filename (relative to hypercrystal_root).
+index_db = "index.sqlite"
+
+# JSON manifest filename (relative to hypercrystal_root).
+manifest = "manifest.json"
+
+# Merkle root filename (relative to hypercrystal_root).
+merkle_root = "merkle_root.txt"
+
+# Hash algorithm. Currently only "sha256" is supported.
+hash = "sha256"
+
+[query]
+# Maximum results returned by `horizon query`.
+default_limit = 50
+
+[meso]
+# Dimension set to use for `horizon run`.
+# Must match a registered set in horizon_meso.
+dimension_set = "Dimension52_v1"

@@ -1,0 +1,21 @@
+[package]
+name = "horizon_core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Horizon Runtime core: orchestrates load → crystalize → query → meso run."
+
+[dependencies]
+denotum_types = { path = "../denotum_types" }
+governance = { path = "../governance" }
+origin_bank = { path = "../origin_bank" }
+horizon_meso = { path = "../horizon_meso" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

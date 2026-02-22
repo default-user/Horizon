@@ -1,0 +1,19 @@
+[package]
+name = "governance"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Config loading, gate checks, fail-closed policy, and capability token skeleton."
+
+[dependencies]
+denotum_types = { path = "../denotum_types" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

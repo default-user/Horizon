@@ -1,0 +1,18 @@
+# Origin Bank Manifest
+# This file describes the contents and contract of the Origin knowledge bank.
+# It is NOT the hypercrystal manifest (that lives in kernel/hypercrystal/manifest.json).
+
+[bank]
+name = "origin"
+description = "Root knowledge bank for the Horizon Runtime."
+version = "0.1.0"
+absorbed_via = "git_subtree"
+
+[contract]
+immutable = true
+runtime_writes_here = false
+crystalize_target = "kernel/hypercrystal"
+
+[formats]
+indexed = ["md", "markdown", "txt", "toml", "json", "yaml", "yml", "rs"]
+heading_extraction = ["md", "markdown"]

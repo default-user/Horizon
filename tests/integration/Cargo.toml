@@ -1,0 +1,15 @@
+[package]
+name = "integration"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[[test]]
+name = "smoke"
+path = "smoke.rs"
+
+[dev-dependencies]
+denotum_types = { path = "../../crates/denotum_types" }
+horizon_core = { path = "../../crates/horizon_core" }
+serde_json = { workspace = true }
+tempfile = { workspace = true }

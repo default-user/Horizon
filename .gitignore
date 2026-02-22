@@ -1,0 +1,6 @@
+/target/
+/kernel/hypercrystal/
+.env
+*.sqlite-shm
+*.sqlite-wal
+Cargo.lock.bak
